@@ -1,0 +1,167 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{hyperref}
+
+\title{\textbf{The Allais Effect Revisited:\\Seismic and Tidal Confounds as a First-Order Hypothesis}}
+\author{
+    Miguel \'Angel Percudani\\
+    \small Independent Researcher, Puan, Buenos Aires, Argentina\\
+    \small \texttt{miguel\_percudani@yahoo.com.ar}\\[0.2cm]
+    \small ORCID: 0009-0007-1748-3212
+}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The Allais effect is a historical anomaly in which anomalous precession of a paraconical pendulum was reported during some solar eclipses. It is not an accepted physical phenomenon: the observations are sparse, sometimes contradictory, and lack modern statistical controls. This note does not claim that the effect is real. Instead, it proposes that the first-order hypothesis should be a combination of local seismic or microseismic disturbances and tidal deformation of the ground. During a solar eclipse, the Sun and the Moon are aligned, producing spring tides and slightly enhanced Earth tides. These small crustal deformations may, in some cases, facilitate microseismic events that a sensitive pendulum can detect. This mechanism could explain the intermittent appearance of the anomaly without invoking new physics. We outline a falsifiable observational roadmap designed first to exclude seismic and thermal confounds before considering any non-conventional interpretation. The note is explicitly speculative and does not validate any alternative gravitational framework.
+\end{abstract}
+
+\section{Introduction}
+The Allais effect refers to reports by Maurice Allais and others of anomalous pendulum motion during solar eclipses, most notably in 1954 and 1959 \cite{allais_original}. The effect is not part of mainstream physics: later observations have produced mixed results, and no reproducible database exists.
+
+This note starts from a simple position: before proposing new physical mechanisms, the known and mundane causes must be excluded. Among these, the most likely are local seismic disturbances and microseismic events. Pendulums of the type used by Allais are sensitive to ground motion, and in the 1950s there was no dense, high-resolution seismic network capable of detecting small events near the instrument.
+
+The document is deliberately conservative. It does not assert that the Allais effect is real. It does not claim that eclipses generate anomalous gravity. It proposes a path to test the seismic-tidal hypothesis first.
+
+\section{Why the Allais Effect Remains Unconvincing}
+Several features prevent the Allais effect from being treated as an established phenomenon:
+
+\begin{enumerate}
+    \item \textbf{Lack of formal reproducibility.} The original reports are not accompanied by machine-readable data, detailed instrument logs, or statistical uncertainty estimates.
+    \item \textbf{Intermittent appearance.} The anomaly has not been observed in every solar eclipse, suggesting that it is not a direct consequence of the geometric alignment alone.
+    \item \textbf{Insufficient environmental controls.} Temperature, pressure, local wind, and ground motion were not monitored to modern standards.
+    \item \textbf{Potential attention bias.} Observers may be more attentive to small instrumental fluctuations during a dramatic event such as an eclipse.
+\end{enumerate}
+
+These issues do not prove that the effect is artificial, but they prevent it from being used as evidence for new physics.
+
+\section{The Seismic Confound}
+A paraconical or Foucault pendulum is not only a gravity sensor. It is also, unavoidably, a very sensitive seismometer. Horizontal ground displacements of a few micrometres can, under the right conditions, perturb the pendulum plane.
+
+Small seismic events of magnitude 1--2, which are imperceptible to humans, occur frequently. In many regions they are common enough that a short experiment could plausibly overlap with one. In the 1950s, there were no dense broadband seismic arrays near most pendulum sites, so such events would have passed unnoticed.
+
+Therefore, any historical report of an Allais-like anomaly is vulnerable to a simple confound: the pendulum may have recorded a local microseismic event that happened to occur during the eclipse window.
+
+An additional observation supports a local rather than a global cause: in some eclipses, different observers using similar pendulums reported opposite results. If the effect were produced directly by the global Sun--Moon alignment, it should appear consistently, although perhaps with varying amplitude. A regional microseismic event, on the other hand, would affect only instruments near its source and could explain why some locations report an anomaly while others do not. Likewise, the two most cited dates --- 30 June 1954 and 2 October 1959 --- correspond to different Earth--Sun distances, so no simple linear dependence on solar distance can be inferred from the available qualitative reports.
+
+\section{Tidal Modulation as a Possible Trigger}
+During a solar eclipse, the Moon is in its new phase, aligned between the Sun and the Earth. This is a syzygy configuration, and the tidal forces of the Sun and the Moon act in nearly the same direction. The result is a spring tide.
+
+Spring tides affect not only the ocean but also the solid Earth. Earth tides produce small vertical and horizontal crustal displacements, typically on the order of centimetres. These are well measured and predictable.
+
+There is a long-standing and moderate literature on possible correlations between tidal stress and small earthquakes or microseismic activity. The effect is weak and not universal, but it is physically plausible that tidal loading can facilitate slip on faults already near their failure threshold.
+
+Thus, a modest tidal stress increase during an eclipse could occasionally trigger a microseismic event close to a pendulum. This would produce an apparent anomaly that is:
+\begin{itemize}
+    \item temporally near the eclipse;
+    \item geographically local;
+    \item intermittent, because it depends on local fault state;
+    \item absent when no small event occurs.
+\end{itemize}
+
+This mechanism would explain the main qualitative features of the Allais reports without requiring any new gravitational interaction.
+
+\section{Speculative Hypothesis}
+We state the hypothesis as a pair of competing possibilities.
+
+\textbf{H1 -- Conservative null:} The historical Allais reports are explained by local seismic or microseismic disturbances, possibly assisted by thermal or instrumental artefacts. No new physics is needed.
+
+\textbf{H2 -- Non-conventional alternative:} A genuine but unknown physical effect may exist. This alternative should only be considered if H1 is rejected under rigorous, controlled conditions.
+
+This note favours H1 as the default working hypothesis.
+
+\section{Proposed Observational Roadmap}
+The following steps are proposed to test the seismic-tidal hypothesis.
+
+\subsection{Phase 1: Historical Register}
+Build a critical register of reported Allais-like events. For each report, collect, when available:
+\begin{itemize}
+    \item date and UTC time of the anomaly;
+    \item instrument location and type;
+    \item eclipse obscuration and local circumstances;
+    \item local weather and thermal state;
+    \item any historical seismic records from nearby stations.
+\end{itemize}
+
+The aim is not to prove the effect, but to determine whether the historical record is sufficient for serious analysis.
+
+\subsection{Phase 2: Seismic Reanalysis}
+For each well-documented historical event, compare the reported anomaly time with available seismic catalogues. Because catalogues are incomplete for very small events, absence of a recorded event will not be definitive, but a coincident event would strongly support H1.
+
+\subsection{Phase 3: Prospective Multi-Instrument Observations}
+For future solar eclipses, deploy an array of instruments:
+\begin{itemize}
+    \item a paraconical pendulum;
+    \item a broadband seismometer;
+    \item a meteorological station measuring temperature, pressure, and wind;
+    \item a GNSS receiver for local crustal deformation;
+    \item optionally, a gravimeter.
+\end{itemize}
+
+All instruments must share a common time base. Observations should be continuous, covering several days before and after the eclipse, not only the eclipse window.
+
+\subsection{Phase 4: Statistical Analysis}
+Compare the pendulum record with the seismic record. A valid anomaly would be:
+\begin{itemize}
+    \item not explainable by a registered seismic event;
+    \item not explainable by temperature or pressure changes;
+    \item reproducible across multiple eclipses and multiple sites.
+\end{itemize}
+
+Any analysis should include pre-registered thresholds and Monte Carlo shuffling to estimate the false-positive rate.
+
+\section{Falsifiability}
+The hypothesis is falsifiable.
+
+\begin{itemize}
+    \item If future observations show pendulum anomalies that coincide with measurable seismic events, H1 is supported.
+    \item If anomalies occur repeatedly without any seismic, thermal, or instrumental cause, then the conservative explanation fails, and the possibility of a non-conventional effect would need to be reconsidered.
+\end{itemize}
+
+A single unexplained event would not be sufficient. Independent replication across eclipses and sites would be required.
+
+\section{Limitations}
+We explicitly acknowledge the following:
+\begin{enumerate}
+    \item The Allais effect itself remains unconfirmed.
+    \item Historical data are likely too sparse for a definitive retrospective test.
+    \item This note does not propose a physical mechanism for any anomalous gravitational effect.
+    \item No alternative gravitational framework, including UAT/UCP, is validated or tested here.
+    \item The proposed seismic-tidal mechanism is plausible but not yet demonstrated in the context of the Allais reports.
+\end{enumerate}
+
+\section{Conclusion}
+The most scientifically responsible approach to the Allais effect is not to ignore it, but to treat it as an unresolved historical anomaly and to test the most ordinary explanations first. A combination of local microseisms and tidal crustal deformation is the most plausible first-order hypothesis. It predicts intermittent, geographically local anomalies that occur near eclipses but not in all eclipses.
+
+We propose a phased observational roadmap that can, in principle, separate ordinary confounds from any real anomaly. Until such data exist, the appropriate conclusion is that the Allais effect remains an unconfirmed historical observation, and no new physics is required to explain it.
+
+\vspace{3mm}
+\noindent\textbf{Acknowledgments:} The author thanks researchers who maintain critical standards in the study of anomalous phenomena.
+
+\begin{thebibliography}{99}
+\bibitem{allais_original}
+M.~Allais, \textit{Mouvements du pendule paraconique et \'eclipse de soleil}, C.~R. Acad. Sci. Paris, 1954.
+
+\bibitem{allais_review}
+Various authors, \textit{The Allais effect: a review of observations and interpretations}, publications in physics journals and conference proceedings.
+
+\bibitem{earth_tides}
+D.~C.~Agnew, \textit{Earth tides}, in Treatise on Geophysics, 2007.
+
+\bibitem{tides_seismicity}
+Various authors, \textit{On the possible relation between Earth tides and seismicity}, geophysical literature.
+
+\bibitem{seismic_networks}
+IRIS Consortium and USGS, \textit{Global and regional seismic catalogues}.
+
+\bibitem{solar_activity}
+NOAA Space Weather Prediction Center, \textit{Solar radio flux and sunspot number archives}.
+
+\end{thebibliography}
+
+\end{document}
